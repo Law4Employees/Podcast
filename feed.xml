@@ -6,7 +6,7 @@
     <atom:link href="https://law4employees.github.io/Podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:04:26 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:43:55 -0500</lastBuildDate>
     <itunes:author>Kwall Barack Nadeau</itunes:author>
     <itunes:summary>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</itunes:summary>
     <itunes:image href="https://law4employees.github.io/Podcast/cover-kbn.jpg"/>
@@ -14,6 +14,44 @@
     <itunes:category text="Government"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Middle District Daily: December 4, 2026</title>
+      <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw<br>Episode length: 3 minutes 14 seconds</p>
+
+<p><b>Clifft v. School District of Lee County</b><br>
+Case No. 2:25-cv-345-SPC-NPM, Fort Myers Division, District Judge Sheri Polster Chappell, decided November 30, 2026<br>
+2026 WL 3687217<br>
+Section 1983 stigma-plus liberty interest (procedural due process) claim by a public school teacher. Result: plaintiff's motion for partial reconsideration of the dismissal of Count IV denied.</p>
+<p>After a lockdown triggered when the teacher used his emergency badge during a panic attack, an administrator reported the incident to district officials and to the Florida Department of Education's Professional Practices Services office as intentional misconduct; the teacher was later reprimanded and his contract was allowed to expire. The court held the motion improperly reargued points already decided. In the alternative, it held the complaint pleaded publication only to the state agency, and communications between government employees and agencies are not a public statement, relying on Southern and Northern District of Florida decisions rather than an Eleventh Circuit holding. The order applies the test from Buxton v. City of Plant City, 871 F.2d 1037 (11th Cir. 1989), but does not address Buxton's holding that placing stigmatizing information in a personnel file or report open to inspection under Florida's public records law is publication, because the complaint did not plead that theory.</p>
+<p>Deadline: None set.</p>
+<p>Practice point: Plead publication through the personnel file, investigative report or other records open under Chapter 119 and cite Buxton; do not rely on a report to an oversight agency alone. Expect public employers to cite Clifft against agency-to-agency publication theories.</p>
+<p><a href="https://1.next.westlaw.com/Document/Ib35e3a50ecec11f1b657c5f8abda0c42/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+
+<p>Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.</p>
+]]></description>
+      <itunes:summary>Middle District of Florida employment decisions newly available on Westlaw
+Episode length: 3 minutes 14 seconds
+
+Clifft v. School District of Lee County
+Case No. 2:25-cv-345-SPC-NPM, Fort Myers Division, District Judge Sheri Polster Chappell, decided November 30, 2026
+2026 WL 3687217
+Section 1983 stigma-plus liberty interest (procedural due process) claim by a public school teacher. Result: plaintiff&#x27;s motion for partial reconsideration of the dismissal of Count IV denied.
+
+After a lockdown triggered when the teacher used his emergency badge during a panic attack, an administrator reported the incident to district officials and to the Florida Department of Education&#x27;s Professional Practices Services office as intentional misconduct; the teacher was later reprimanded and his contract was allowed to expire. The court held the motion improperly reargued points already decided. In the alternative, it held the complaint pleaded publication only to the state agency, and communications between government employees and agencies are not a public statement, relying on Southern and Northern District of Florida decisions rather than an Eleventh Circuit holding. The order applies the test from Buxton v. City of Plant City, 871 F.2d 1037 (11th Cir. 1989), but does not address Buxton&#x27;s holding that placing stigmatizing information in a personnel file or report open to inspection under Florida&#x27;s public records law is publication, because the complaint did not plead that theory.
+Deadline: None set.
+Practice point: Plead publication through the personnel file, investigative report or other records open under Chapter 119 and cite Buxton; do not rely on a report to an oversight agency alone. Expect public employers to cite Clifft against agency-to-agency publication theories.
+Westlaw (subscribers):
+https://1.next.westlaw.com/Document/Ib35e3a50ecec11f1b657c5f8abda0c42/View/FullText.html?transitionType=AICoCounselNext
+
+Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.
+</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 -0500</pubDate>
+      <enclosure url="https://law4employees.github.io/Podcast/episodes/mdfla-2026-12-04.mp3" length="1553484" type="audio/mpeg"/>
+      <guid isPermaLink="false">mdfla-2026-12-04.mp3</guid>
+      <itunes:duration>00:03:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Employee Rights Weekly: November 23 through November 29, 2026</title>
       <description><![CDATA[<p><b>Coverage:</b> November 23 through November 29, 2026<br><b>Episode length:</b> 13 minutes 40 seconds</p>
