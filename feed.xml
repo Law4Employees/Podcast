@@ -6,7 +6,7 @@
     <atom:link href="https://law4employees.github.io/Podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:39:38 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:34:34 -0500</lastBuildDate>
     <itunes:author>Kwall Barack Nadeau</itunes:author>
     <itunes:summary>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</itunes:summary>
     <itunes:image href="https://law4employees.github.io/Podcast/cover-kbn.jpg"/>
@@ -14,6 +14,46 @@
     <itunes:category text="Government"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Middle District Daily: December 25, 2026</title>
+      <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw</p>
+<p>Episode length: 3 minutes 49 seconds</p>
+<p><b>Clifft v. School District of Lee County</b><br>
+Case No. 2:25-cv-345-SPC-NPM, Fort Myers Division, District Judge Sheri Polster Chappell, decided December 23, 2026<br>
+Westlaw citation: 2026 WL 3945147<br>
+ADA failure to accommodate and retaliation, and Florida Public Whistleblower Act retaliation. Cross-motions for summary judgment: the accommodation claim goes to trial; judgment for the district on the ADA retaliation and whistleblower counts.</p>
+<p>A jury could find a roughly five to fifteen minute break after classroom disturbances reasonable, given six disturbances in seven months, and the district offered no meaningful evidence of undue hardship. An email describing his anxiety as manageable left a fact question on whether he withdrew the request. On retaliation, the court assumed a prima facie case and held that six pretext arguments, mostly inconsistencies around the badge incident, were ancillary to the core reason: security was already present and no emergency existed. On the whistleblower claim, complaints about student conduct fall outside the statute, and a complaint about a counselor's week-long delay lacked any basis to call it malfeasance, misfeasance or gross neglect. The court relied on Bush v. DeLoach and distinguished Anderson v. Huffman.</p>
+<p>Deadline: None set. Judgment is withheld until the case ends.</p>
+<p>Practice point: Cite the hardship holding where an employer offers no evidence of burden. On pretext, attack the stated reason itself, not side inconsistencies. In a written whistleblower complaint, describe employee conduct and tie it to a statutory category.</p>
+<p><a href="https://1.next.westlaw.com/Document/Icbb86f40ff2911f18fedf0fa41e64983/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p>Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.</p>
+]]></description>
+      <itunes:summary>Middle District of Florida employment decisions newly available on Westlaw
+Episode length: 3 minutes 49 seconds
+
+Clifft v. School District of Lee County
+Case No. 2:25-cv-345-SPC-NPM, Fort Myers Division, District Judge Sheri Polster Chappell, decided December 23, 2026
+Westlaw citation: 2026 WL 3945147
+ADA failure to accommodate and retaliation, and Florida Public Whistleblower Act retaliation. Cross-motions for summary judgment: the accommodation claim goes to trial; judgment for the district on the ADA retaliation and whistleblower counts.
+
+A jury could find a roughly five to fifteen minute break after classroom disturbances reasonable, given six disturbances in seven months, and the district offered no meaningful evidence of undue hardship. An email describing his anxiety as manageable left a fact question on whether he withdrew the request. On retaliation, the court assumed a prima facie case and held that six pretext arguments, mostly inconsistencies around the badge incident, were ancillary to the core reason: security was already present and no emergency existed. On the whistleblower claim, complaints about student conduct fall outside the statute, and a complaint about a counselor&#x27;s week-long delay lacked any basis to call it malfeasance, misfeasance or gross neglect. The court relied on Bush v. DeLoach and distinguished Anderson v. Huffman.
+
+Deadline: None set. Judgment is withheld until the case ends.
+
+Practice point: Cite the hardship holding where an employer offers no evidence of burden. On pretext, attack the stated reason itself, not side inconsistencies. In a written whistleblower complaint, describe employee conduct and tie it to a statutory category.
+
+Westlaw (subscribers):
+https://1.next.westlaw.com/Document/Icbb86f40ff2911f18fedf0fa41e64983/View/FullText.html?transitionType=AICoCounselNext
+
+Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.
+</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 -0500</pubDate>
+      <enclosure url="https://law4employees.github.io/Podcast/episodes/mdfla-2026-12-25.mp3" length="1829964" type="audio/mpeg"/>
+      <guid isPermaLink="false">mdfla-2026-12-25.mp3</guid>
+      <itunes:duration>00:03:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Middle District Daily: December 24, 2026</title>
       <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw. Episode length: 7 minutes.</p>
