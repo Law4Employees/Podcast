@@ -6,7 +6,7 @@
     <atom:link href="https://law4employees.github.io/Podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:34:34 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:31:27 -0500</lastBuildDate>
     <itunes:author>Kwall Barack Nadeau</itunes:author>
     <itunes:summary>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</itunes:summary>
     <itunes:image href="https://law4employees.github.io/Podcast/cover-kbn.jpg"/>
@@ -14,6 +14,46 @@
     <itunes:category text="Government"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Middle District Daily: December 28, 2026</title>
+      <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw</p>
+<p>Episode length: 2 minutes 24 seconds</p>
+<p><strong>Scardino v. School Board of Hillsborough County</strong><br>
+Case No. 8:26-cv-01846-WFJ-GDP, Tampa Division, District Judge William F. Jung, decided December 23, 2026<br>
+Westlaw citation: 2026 WL 3947181<br>
+Section 1983 Fourth Amendment challenge to suspicionless urine drug screening of a school board employee. Motion to dismiss denied; magistrate judge's report and recommendation adopted without objection.</p>
+<p>The amended complaint alleges the board required a urine sample with no reasonable suspicion, under its own Safe Driver Plan, which expressly requires the testing. Because the plan mandates the test, the court found the search adequately tied to the board's policy, relying on McDowell v. Brown. It did not decide whether the special needs exception applies, treating the balancing as fact intensive and better suited to a later stage, relying on AFSCME Council 79 v. Scott. This is an unopposed adoption and applies circuit law without extending it. CoCounsel found no contrary Middle District ruling on the pleading stage point.</p>
+<p>Deadline: None set.</p>
+<p>Practice point: Where a written policy mandates suspicionless testing, plead the policy language, the absence of individualized suspicion and the actual duties of the position, so the special needs balance cannot be resolved on a motion to dismiss. Expect the board to build a safety sensitivity record at summary judgment.</p>
+<p><a href="https://1.next.westlaw.com/Document/I66a64e20ff6911f18fedf0fa41e64983/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p>Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.</p>
+]]></description>
+      <itunes:summary>Middle District of Florida employment decisions newly available on Westlaw
+Episode length: 2 minutes 24 seconds
+
+Scardino v. School Board of Hillsborough County
+Case No. 8:26-cv-01846-WFJ-GDP, Tampa Division, District Judge William F. Jung, decided December 23, 2026
+Westlaw citation: 2026 WL 3947181
+Section 1983 Fourth Amendment challenge to suspicionless urine drug screening of a school board employee. Motion to dismiss denied; magistrate judge&#x27;s report and recommendation adopted without objection.
+
+The amended complaint alleges the board required a urine sample with no reasonable suspicion, under its own Safe Driver Plan, which expressly requires the testing. Because the plan mandates the test, the court found the search adequately tied to the board&#x27;s policy, relying on McDowell v. Brown. It did not decide whether the special needs exception applies, treating the balancing as fact intensive and better suited to a later stage, relying on AFSCME Council 79 v. Scott. This is an unopposed adoption and applies circuit law without extending it. CoCounsel found no contrary Middle District ruling on the pleading stage point.
+
+Deadline: None set.
+
+Practice point: Where a written policy mandates suspicionless testing, plead the policy language, the absence of individualized suspicion and the actual duties of the position, so the special needs balance cannot be resolved on a motion to dismiss. Expect the board to build a safety sensitivity record at summary judgment.
+
+Westlaw (subscribers):
+https://1.next.westlaw.com/Document/I66a64e20ff6911f18fedf0fa41e64983/View/FullText.html?transitionType=AICoCounselNext
+
+Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.
+</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 -0500</pubDate>
+      <enclosure url="https://law4employees.github.io/Podcast/episodes/mdfla-2026-12-28.mp3" length="1149332" type="audio/mpeg"/>
+      <guid isPermaLink="false">mdfla-2026-12-28.mp3</guid>
+      <itunes:duration>00:02:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Middle District Daily: December 25, 2026</title>
       <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw</p>
