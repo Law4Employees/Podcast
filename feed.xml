@@ -6,7 +6,7 @@
     <atom:link href="https://law4employees.github.io/Podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:39:24 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:38:14 -0500</lastBuildDate>
     <itunes:author>Kwall Barack Nadeau</itunes:author>
     <itunes:summary>Employee Rights Weekly from Kwall Barack Nadeau (employeerights.com). Each Monday: new Eleventh Circuit and Florida appellate employment decisions, plus new EEOC, DOL and NLRB guidance. Created with AI. Not legal advice. Check every source before relying on it.</itunes:summary>
     <itunes:image href="https://law4employees.github.io/Podcast/cover-kbn.jpg"/>
@@ -14,6 +14,76 @@
     <itunes:category text="Government"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Middle District Daily: January 1, 2027</title>
+      <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw</p>
+<p>Episode length: 9 minutes 6 seconds</p>
+<p><strong>Tse v. Pax Technology, Inc.</strong><br>Case No. 3:26-cv-251-TJC-LLL, Jacksonville Division, Senior District Judge Timothy J. Corrigan, decided December 30, 2026<br>Westlaw citation: 2026 WL 3989795<br>FMLA interference and retaliation, plus ADA and FCRA claims added by amendment. Motion to compel arbitration denied on waiver; motion to stay moot.</p>
+<p>Pax conceded waiver as to the FMLA counts. It answered without raising arbitration, asked for a jury, mediated and took extensive discovery, including medical subpoenas and an independent medical exam request, and moved to compel only after the ADA and FCRA counts were added. The court distinguished Collado and the Krinsk revival doctrine because the original complaint's footnote flagged those claims, the discovery fit them, and all claims share the same operative facts. It also said Collado used the old two-prong test and that Morgan v. Sundance leaves Collado, and Krinsk revival, of uncertain vitality, without refusing to follow either. The court cited Derriman and Adams (Morgan largely displaced the prior framework) and Gaudreau (questioning Krinsk) against Mansour (Collado still good law), and sided with the Derriman and Adams view.</p>
+<p>Deadline: Answer to the amended complaint due January 22, 2027. A separate amended scheduling order will extend remaining deadlines by about three months.<br>Practice point: Flag expected claims in the original complaint, even in a footnote, and keep a running record of each litigation step the defendant takes. Expect the defense to lead with Collado, Krinsk and Mansour.</p>
+<p><a href="https://1.next.westlaw.com/Document/I348c065004aa11f299d7ccc63470f4ed/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p><strong>Crawford v. Lakeland Regional Health Systems, Inc.</strong><br>Case No. 8:26-cv-120-TPB-NHA, Tampa Division, District Judge Tom Barber, decided December 30, 2026<br>Westlaw citation: 2026 WL 3989823<br>Title VII and FCRA religious disparate treatment, accommodation and retaliation, plus ADA disability discrimination. Motion to dismiss the second amended complaint denied in full.</p>
+<p>Repleaded allegations of a suspended program, narrowed managerial duties and a credential removed from a development policy "barely" met the Muldrow some-harm standard. Applying Groff, the court would not find at the pleading stage that presenting the mandated nutrition plan alongside other approaches was unreasonable or an undue hardship, while noting an employee cannot dictate institutional messaging. On retaliation it noted the Eleventh Circuit's Jean-Pierre decision on bare accommodation requests, found internal opposition and an EEOC charge alleged, and held a one-year gap insufficient alone under Thomas v. Cooper Lighting but sufficient with the surrounding allegations. On the ADA count, whether she was fired solely for inability to return (Wood v. Green) or whether disability was a but-for cause (Akridge) could not be decided on the pleadings.</p>
+<p>Deadline: Defendants' answer due January 14, 2027.<br>Practice point: Plead concrete changes to duties, credentials and opportunities. Plead opposition and the charge separately from the accommodation request. On a leave termination, allege facts beyond exhaustion of leave.</p>
+<p><a href="https://1.next.westlaw.com/Document/I72bd162004ab11f299d7ccc63470f4ed/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p><strong>Balla v. Adventist Health System/Sunbelt, Inc.</strong><br>Case No. 6:25-cv-2489-ACC-DCI, Orlando Division, District Judge Anne C. Conway, decided December 30, 2026<br>Westlaw citation: 2026 WL 3991139<br>Title VII, Section 1981 and FCRA retaliation. Motion to dismiss the third amended complaint granted with prejudice.</p>
+<p>The plaintiff complained in writing about a peer with no supervisory authority, alleging racially derogatory comments and one shove causing no injury, and expressly disclaimed a hostile work environment claim. Analyzing all three statutes under one standard, the court held she lacked an objectively reasonable belief that she opposed an unlawful practice, reading McCann v. Tillman, Butler and Little as holding an isolated coworker remark is not itself an unlawful employment practice, and also relying on Yelling. With no protected activity, causation failed. Set beside Crawford, decided the same day, the difference is that Crawford's plaintiff alleged opposition plus an EEOC charge.</p>
+<p>Deadline: None. The case is closed.<br>Practice point: Document what the client reported and why it described an unlawful practice, such as a pattern, a supervisor's role, or the employer's response. Expect defendants to cite this order on objective reasonableness.</p>
+<p><a href="https://1.next.westlaw.com/Document/I75c060b004cf11f2a1e6c35553ebcab0/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p><strong>Marin v. Target Corporation</strong><br>Case No. 2:26-cv-3418-SPC-KRH, Fort Myers Division, District Judge Sheri Polster Chappell, decided December 30, 2026<br>Westlaw citation: 2026 WL 3985703<br>Pro se Section 1981, Title VII, FLSA retaliation and FCRA claims. Tolling request denied; Title VII and FCRA counts dismissed for failure to exhaust; Section 1981 and FLSA retaliation counts dismissed without prejudice as a shotgun pleading.</p>
+<p>A seasonal team member was fired three days after a written complaint. She filed an online EEOC inquiry but never completed intake or filed a charge, and the EEOC closed the inquiry in September 2025. The court noted an inquiry is not a charge and found no extraordinary circumstances, since she gave no reason for not reading the closure email until June 2026. Each count incorporated all 32 factual paragraphs. The FLSA retaliation count received no merits ruling.</p>
+<p>Deadline: Amended complaint due January 12, 2027, or the case may be dismissed and closed.<br>Practice point: Confirm that a client's online inquiry actually became a charge, and calendar the 365-day FCRA window.</p>
+<p><a href="https://1.next.westlaw.com/Document/I8fc5e050046311f2b510a3a94cc90179/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p><strong>Gagnon v. A &amp; E Adventures LLC</strong><br>Case No. 2:26-cv-1100-KCD-NPM, Fort Myers Division, District Judge Kyle C. Dudek, decided December 29, 2026<br>Westlaw citation: 2026 WL 3983768<br>Florida Minimum Wage Act putative class action. Procedural order: case stayed and administratively closed after the corporate defendant's bankruptcy.</p>
+<p>After removal on federal question grounds and a magistrate judge's remand order, the corporate defendant filed bankruptcy. Under its inherent docket-control authority, the court stayed the whole case, including the claims against the owner, because his liability is joint and several with the company and no independent tort is alleged. The owner's Rule 72 objections to the remand order were denied without prejudice.</p>
+<p>Deadline: The owner may reassert the remand objections within 14 days after an order reopening the case.<br>Practice point: Where an owner is sued on a joint and several theory, expect a request to extend the entity's bankruptcy stay to him, and plead individual liability in a way that does not depend on the entity.</p>
+<p><a href="https://1.next.westlaw.com/Document/Icd0f1f70042811f283f5fccd9a5b1e11/View/FullText.html?transitionType=AICoCounselNext">Westlaw (subscribers)</a></p>
+<p>Coverage is limited to decisions Westlaw has published; short procedural orders may not appear. Created with AI. Not legal advice. Check every source before relying on it.</p>
+]]></description>
+      <itunes:summary>Middle District of Florida employment decisions newly available on Westlaw
+Episode length: 9 minutes 6 seconds
+
+Tse v. Pax Technology, Inc.
+Case No. 3:26-cv-251-TJC-LLL, Jacksonville Division, Senior District Judge Timothy J. Corrigan, decided December 30, 2026
+Westlaw citation: 2026 WL 3989795
+FMLA interference and retaliation, plus ADA and FCRA claims added by amendment. Motion to compel arbitration denied on waiver; motion to stay moot.
+
+Pax conceded waiver as to the FMLA counts. It answered without raising arbitration, asked for a jury, mediated and took extensive discovery, including medical subpoenas and an independent medical exam request, and moved to compel only after the ADA and FCRA counts were added. The court distinguished Collado and the Krinsk revival doctrine because the original complaint&#x27;s footnote flagged those claims, the discovery fit them, and all claims share the same operative facts. It also said Collado used the old two-prong test and that Morgan v. Sundance leaves Collado, and Krinsk revival, of uncertain vitality, without refusing to follow either. The court cited Derriman and Adams (Morgan largely displaced the prior framework) and Gaudreau (questioning Krinsk) against Mansour (Collado still good law), and sided with the Derriman and Adams view.
+
+Deadline: Answer to the amended complaint due January 22, 2027. A separate amended scheduling order will extend remaining deadlines by about three months.
+
+Practice point: Flag expected claims in the original complaint, even in a footnote, and keep a running record of each litigation step the defendant takes. Expect the defense to lead with Collado, Krinsk and Mansour.
+
+Westlaw (subscribers):
+https://1.next.westlaw.com/Document/I348c065004aa11f299d7ccc63470f4ed/View/FullText.html?transitionType=AICoCounselNext
+
+Crawford v. Lakeland Regional Health Systems, Inc.
+Case No. 8:26-cv-120-TPB-NHA, Tampa Division, District Judge Tom Barber, decided December 30, 2026
+Westlaw citation: 2026 WL 3989823
+Title VII and FCRA religious disparate treatment, accommodation and retaliation, plus ADA disability discrimination. Motion to dismiss the second amended complaint denied in full.
+
+Repleaded allegations of a suspended program, narrowed managerial duties and a credential removed from a development policy &quot;barely&quot; met the Muldrow some-harm standard. Applying Groff, the court would not find at the pleading stage that presenting the mandated nutrition plan alongside other approaches was unreasonable or an undue hardship, while noting an employee cannot dictate institutional messaging. On retaliation it noted the Eleventh Circuit&#x27;s Jean-Pierre decision on bare accommodation requests, found internal opposition and an EEOC charge alleged, and held a one-year gap insufficient alone under Thomas v. Cooper Lighting but sufficient with the surrounding allegations. On the ADA count, whether she was fired solely for inability to return (Wood v. Green) or whether disability was a but-for cause (Akridge) could not be decided on the pleadings.
+
+Deadline: Defendants&#x27; answer due January 14, 2027.
+
+Practice point: Plead concrete changes to duties, credentials and opportunities. Plead opposition and the charge separately from the accommodation request. On a leave termination, allege facts beyond exhaustion of leave.
+
+Westlaw (subscribers):
+https://1.next.westlaw.com/Document/I72bd162004ab11f299d7ccc63470f4ed/View/FullText.html?transitionType=AICoCounselNext
+
+Balla v. Adventist Health System/Sunbelt, Inc.
+Case No. 6:25-cv-2489-ACC-DCI, Orlando Division, District Judge Anne C. Conway, decided December 30, 2026
+Westlaw citation: 2026 WL 3991139
+Title VII, Section 1981 and FCRA retaliation. Motion to dismiss the third amended complaint granted with prejudice.
+
+The plaintiff complained in writing about a peer with no supervisory authority, alleging racially derogatory comments and one shove causi</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 -0500</pubDate>
+      <enclosure url="https://law4employees.github.io/Podcast/episodes/mdfla-2027-01-01.mp3" length="4365801" type="audio/mpeg"/>
+      <guid isPermaLink="false">mdfla-2027-01-01.mp3</guid>
+      <itunes:duration>00:09:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Middle District Daily: December 31, 2026</title>
       <description><![CDATA[<p>Middle District of Florida employment decisions newly available on Westlaw</p>
